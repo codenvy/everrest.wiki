@@ -3,7 +3,7 @@
 # Resource methods
 
 Resource methods are methods of a resource class annotated with request method designation. Method which has such annotations **musr** be public. JAX-RS defines a next set of request methods: `@GET`, `@POST`, `@PUT`, `@DELETE`, `@HEAD`. This set can be extended by writing own annotations and that annotation must be annotated with `@HttpMethod` annotation. Here is example of creation annotation for !WebDav method `PROPFIND`:
-```
+```java
 import java.lang.annotation.ElementType;
 import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolicy;
