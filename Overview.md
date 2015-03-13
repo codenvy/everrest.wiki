@@ -4,7 +4,7 @@
   - Easy integrate with [[Spring Integration|Spring Integration]], [[Picocontainer Integration|Picocontainer Integration]], [[Guice Integration|Guice Integration]].
   - [WADL](WADL)
   - [[Filters|Filters]]
-  - [Support of X-HTTP-Method-Override HTTP header](XHTTPMethodOverride)
+  - [[Support of X-HTTP-Method-Override HTTP header|XHTTP-Method-Override]]
   - [Support JSR-250 security annotations](JSR250)
   - [[Support of Groovy programming language|Groovy]]
 
