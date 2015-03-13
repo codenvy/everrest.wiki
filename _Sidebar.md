@@ -3,6 +3,6 @@
     * Resources
       * [[Resources|Resources]]
       * [[Resource methods|Resource methods]]
-
+      * [[Resource locators|Resource locators]]
   * Extensions
   * Integration
