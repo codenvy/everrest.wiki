@@ -93,4 +93,5 @@ public class MyResource
 ```
 
 **None-Root resources**.
+
   Such resources are instantiated in runtime by JAX-RS application and not need to have public constructor.
