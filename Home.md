@@ -1,1 +1,1 @@
-Welcome to the everrest wiki!
+Welcome to the everrest wiki. Use the sidebar on the right.
