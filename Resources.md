@@ -34,16 +34,17 @@ EverrestProcessor processor = new EverrestProcessor(new ResourceBinderImpl(),
 **Constructor parameters and fields**.
 
   *Allowed annotations*:
-||Annotation type||Description||
-||`@javax.ws.rs.Context`||Inject instances of JAX-RS or request components. See details about this annotation bellow.||
-||`@javax.ws.rs.HeaderParam`||Inject the value of header parameter with specified name, e.g. @!HeaderParam("Content-type")||
-||`@javax.ws.rs.CookieParam`||Inject the value extracted from HTTP cookie.||
-||`@javax.ws.rs.MatrixParam`||Inject the value extracted from URI matrix parameter.||
-||`@javax.ws.rs.QueryParam`||Inject the value extracted from query parameter||
-||`@javax.ws.rs.PathParam`||Inject the value extracted from request URI.||
-||`@org.everrest.core.Property`||Inject the value of named property from `org.everrest.core.InitialProperties`||
-||`@javax.ws.rs.DefaultValue`||Provide String representation of default value for parameter of field. Will be used if there is not info for initialization parameter in request. Used together with any annotation described above (except `@Context`)||
-||`@javax.ws.rs.Encoded`||Disable automatic decoding (URL decoding) of parameter values bound using `@QueryParam`, `@PathParam`, `@MatrixParam`.||
+|Annotation type|Description|
+|---------------|-----------|
+|`@javax.ws.rs.Context`|Inject instances of JAX-RS or request components. See details about this annotation bellow.|
+|`@javax.ws.rs.HeaderParam`|Inject the value of header parameter with specified name, e.g. @!HeaderParam("Content-type")|
+|`@javax.ws.rs.CookieParam`|Inject the value extracted from HTTP cookie.|
+|`@javax.ws.rs.MatrixParam`|Inject the value extracted from URI matrix parameter.|
+|`@javax.ws.rs.QueryParam`|Inject the value extracted from query parameter|
+|`@javax.ws.rs.PathParam`|Inject the value extracted from request URI.|
+|`@org.everrest.core.Property`|Inject the value of named property from `org.everrest.core.InitialProperties`|
+|`@javax.ws.rs.DefaultValue`|Provide String representation of default value for parameter of field. Will be used if there is not info for initialization parameter in request. Used together with any annotation described above (except `@Context`)|
+|`@javax.ws.rs.Encoded`|Disable automatic decoding (URL decoding) of parameter values bound using `@QueryParam`, `@PathParam`, `@MatrixParam`.|
 
   *Allowed types for annotated parameters are (except `@javax.ws.rs.Context`)*:
   1. Primitive types, except char.
