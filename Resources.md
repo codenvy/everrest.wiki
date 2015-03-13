@@ -55,17 +55,19 @@ EverrestProcessor processor = new EverrestProcessor(new ResourceBinderImpl(),
   1. `List<T>`, `Set<T>`, or `SortedSet<T>`, where `T` satisﬁes 2, 3 or 4 above
 
   *Fields and parameters with* `@javax.ws.rs.Context` *annotation*:
-|| **Type** || **Description** ||
-||`javax.ws.rs.core.HttpHeaders`||Provide access to all HTTP headers information||
-||`javax.ws.rs.core.SecurityContext`||Provide access to security related information, such as user principal information and checking user's roles. Some information may be not available if user was not authenticated||
-||`javax.ws.rs.core.Request`||JAX-RS request||
-||`javax.ws.rs.core.UriInfo`||URI related information||
-||`javax.ws.rs.ext.Providers`||Providers||
-||`org.everrest.core.InitialProperties`||Provide access to context properties. See static 	methods `get/setProperty` in `org.everrest.core.impl.RequestHandlerImpl`||
-||`javax.servlet.http.HttpServletRequest`||Servlet request||
-||`javax.servlet.http.HttpServletResponse`||Servlet response||
-||`javax.servlet.ServletConfig`||Servlet config||
-||`javax.servlet.ServletContext`||Servlet context||
+
+| **Type** | **Description** |
+|----------|-----------------|
+|`javax.ws.rs.core.HttpHeaders`|Provide access to all HTTP headers information|
+|`javax.ws.rs.core.SecurityContext`||Provide access to security related information, such as user principal information and checking user's roles. Some information may be not available if user was not authenticated|
+|`javax.ws.rs.core.Request`|JAX-RS request|
+|`javax.ws.rs.core.UriInfo`|URI related information|
+|`javax.ws.rs.ext.Providers`|Providers|
+|`org.everrest.core.InitialProperties`|Provide access to context properties. See static 	methods `get/setProperty` in `org.everrest.core.impl.RequestHandlerImpl`|
+|`javax.servlet.http.HttpServletRequest`|Servlet request|
+|`javax.servlet.http.HttpServletResponse`|Servlet response|
+|`javax.servlet.ServletConfig`|Servlet config|
+|`javax.servlet.ServletContext`|Servlet context|
 
 Example:
 ```java
