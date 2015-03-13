@@ -4,15 +4,15 @@
 Resource is a Java class that uses JAX-RS annotations which describe it as corresponded Web-Resource. Resource must have at least one method with `@javax.ws.rs.Path` annotation or request method annotation (`GET`, `POST`,etc). There is two kind of resources *root resources* and *not root resources*. In other hand resources may be *singleton* and *per-request*. Instance of *per-request* resources created for each request, instances of singleton resources exists allways. Per-request behavior is declared by specification as default for all resources. Since per-request instanced created for each request this way look preferable for concurrency.
 
 **Root resources**.
-  All root resources **must** be annotated with `@javax.ws.rs.Path`. Root resources provide access to sub-resources. Root resource classes are instantiated by the !EverRest in runtime.
+  All root resources **must** be annotated with `@javax.ws.rs.Path`. Root resources provide access to sub-resources. Root resource classes are instantiated by the EverRest in runtime.
   - *Constructor*.
-  Root resource **must** have at least one public constructor. Constructor may have parameters, value for this parameters should be provided by !EverRest in runtime. If class has more than one public constructor then the constructor with the most parameters will be used. Parameters may be annotated with one of the following: `@Context`, `@Header-Param`, `@CookieParam`, `@MatrixParam`, `@QueryParam`, `@PathParam` or `@org.everrest.core.Property`. Such parameters have no sence for root resources that has singleton lifecycle. Constructor's parameters without annotation will be resolved by `org.everrest.core.DependencySupplier`.  See [[Dependency Resolving|dependency resolving]] for details.
+  Root resource **must** have at least one public constructor. Constructor may have parameters, value for this parameters should be provided by EverRest in runtime. If class has more than one public constructor then the constructor with the most parameters will be used. Parameters may be annotated with one of the following: `@Context`, `@Header-Param`, `@CookieParam`, `@MatrixParam`, `@QueryParam`, `@PathParam` or `@org.everrest.core.Property`. Such parameters have no sence for root resources that has singleton lifecycle. Constructor's parameters without annotation will be resolved by `org.everrest.core.DependencySupplier`.  See [[Dependency Resolving|dependency resolving]] for details.
   - *Fields*.
   Fields of per-request resource may be annotated with the same set of annotation as constructor's parameters plus `@org.everrest.core.Inject`. Since fields injected in runtime such annotation have not sence for resources with lifecycle other then per-request. Filds annotated with `@org.everrest.core.Inject` will be resolved by `DependencySupplier`. See [[Dependency Resolving|dependency resolving]] for details.
   - *Singleton*.
   Note: There is no any requirements about constructors and fields of singleton resources. Developer of resources is responsible about creation instance of resource.
   - *Deploy*
-  Root resources may be deployed in !EverRest framework in two ways:
+  Root resources may be deployed in EverRest framework in two ways:
     1. Use `javax.ws.rs.core.Application`. This is abstract class which can deliver instances or classes of resources. Method getClasses() delivers *per-request* resources, method getSingletons() devivers singleton resources.
 ```java
 EverrestProcessor processor = new EverrestProcessor(new ResourceBinderImpl(),
