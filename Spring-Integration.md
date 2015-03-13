@@ -2,7 +2,7 @@
 # Spring
 
 First you need configure Spring `DispatcherServlet` in your `web.xml`:
-```
+```xml
 <servlet>
       <servlet-name>everrest</servlet-name>
       <servlet-class>org.springframework.web.servlet.DispatcherServlet</servlet-class>
@@ -16,7 +16,7 @@ First you need configure Spring `DispatcherServlet` in your `web.xml`:
 Not need add any others in web.xml since we will use Spring to set up components of !EverRest framework and our JAX-RS components.
 
 Since we set `servlet-name` as `everrest` we need create file *everrest-servlet.xml* in the WEB-INF directory of your web application with content as following:
-```
+```xml
 <beans xmlns="http://www.springframework.org/schema/beans"
 xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
 xmlns:p="http://www.springframework.org/schema/p"
