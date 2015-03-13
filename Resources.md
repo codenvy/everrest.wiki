@@ -14,7 +14,7 @@ Resource is a Java class that uses JAX-RS annotations which describe it as corre
   - *Deploy*
   Root resources may be deployed in !EverRest framework in two ways:
     1. Use `javax.ws.rs.core.Application`. This is abstract class which can deliver instances or classes of resources. Method getClasses() delivers *per-request* resources, method getSingletons() devivers singleton resources.
-```
+```java
 EverrestProcessor processor = new EverrestProcessor(new ResourceBinderImpl(),
    new ApplicationProviderBinder(),
    new DependencySupplierImpl(),
@@ -66,7 +66,7 @@ EverrestProcessor processor = new EverrestProcessor(new ResourceBinderImpl(),
 ||`javax.servlet.ServletContext`||Servlet context||
 
 Example:
-```
+```java
 @Path("a")
 public class MyResource
 {
