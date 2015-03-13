@@ -67,20 +67,22 @@ Entity parameter is produced from request body. **Note:** There is one limitatio
 **Return type**
 
 Methods may return one of the following types:
-|| **Java type** || **Response status and description** ||
-||`void`||Response with status 204 end empty body.||
-||`javax.ws.rs.core.Response`||Response with body specified in entity variable, status specified in status variable and set of specified headers.||
-||`javax.ws.rs.core.GenericEntity<T>`||Entity of response of generic type. Need this if method return generic type. If return value is not `null`, a 200 status returned, `null` value returns 204 status.||
-||`java.lang.Object`||Other types. If return value is not `null`, a 200 status returned, `null` value returns 204 status.||
+
+| **Java type** | **Response status and description** |
+|---------------|-------------------------------------|
+|`void`|Response with status 204 end empty body.|
+|`javax.ws.rs.core.Response`|Response with body specified in entity variable, status specified in status variable and set of specified headers.|
+|`javax.ws.rs.core.GenericEntity<T>`|Entity of response of generic type. Need this if method return generic type. If return value is not `null`, a 200 status returned, `null` value returns 204 status.|
+|`java.lang.Object`|Other types. If return value is not `null`, a 200 status returned, `null` value returns 204 status.|
 
 Supported objects and content types are the same as **Entity parameter** except `multipart/**` content type. This type is not supported for output. And one more java type `javax.ws.rs.core.StreamingOutput` is supported for output. This type should be in use when service need to stream the output. It should be very useful for large responses.
 
-**@Consumes and @Produces*
+**@Consumes and @Produces**
 
 `@Consumes` annotation declare which content type is acceptable for method. If method does not have such annotation then resource class will be checked for this annotation. It minds annotation may be provided once at resource class and will be actual for all methods of this resource class. If annotation  nor presents at method nor presents on resource class  method will be considered as consuming any types of content.
 
 `@Produces` annotations declare that content type which method produced. Annotations from resource class contained current method is processed in the same way as for `@Consumes` annotation.
-```
+```java
 @GET
 @Produces("application/json")
 public Book get()
