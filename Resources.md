@@ -34,6 +34,7 @@ EverrestProcessor processor = new EverrestProcessor(new ResourceBinderImpl(),
 **Constructor parameters and fields**.
 
   *Allowed annotations*:
+
 |Annotation type|Description|
 |---------------|-----------|
 |`@javax.ws.rs.Context`|Inject instances of JAX-RS or request components. See details about this annotation bellow.|
