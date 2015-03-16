@@ -13,15 +13,15 @@
     - [[Testing|Testing]]
   - Extensions
     - [[Filters|Filters]]
-    - [Web Application Description Language (WADL)](WADL)
-    - [X-HTTP-Method-Override HTTP header](XHTTPMethodOverride)
-    - [[Asynchronous Requests|Asynchronous requests]]
+    - [[Web Application Description Language (WADL)|ADL]]
+    - [[X-HTTP-Method-Override HTTP header|]]
+    - [[Asynchronous requests|Asynchronous requests]]
     - [[Groovy|Groovy]]
     - [[Method Invocation|Method Invocation]]
     - [[Request Tracing|Request Tracing]]
   - Integration
-    - [[Servlets Integration|Servlets]]
-    - [[Exo Container Integration|ExoContainer]]
-    - [[Guice Integration|Guice]]
-    - [[Picocontainer Integration|Picocontainer]]
-    - [[Spring Integration|Spring]]
+    - [[Servlets|Servlets]]
+    - [[ExoContainer|ExoContainer]]
+    - [[Guice|Guice]]
+    - [[Picocontainer|Picocontainer]]
+    - [[Spring|Spring]]
