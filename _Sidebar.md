@@ -1,5 +1,5 @@
   * User's guide
-    * [[Overview|Overview]]
+    * [[Overview|Home]]
     * Resources
       * [[Resources|Resources]]
       * [[Resource methods|Resource methods]]
