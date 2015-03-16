@@ -14,7 +14,7 @@
   - Extensions
     - [[Filters|Filters]]
     - [[Web Application Description Language (WADL)|ADL]]
-    - [[X-HTTP-Method-Override HTTP header|]]
+    - [[X-HTTP-Method-Override HTTP header|XHTTP Method Override]]
     - [[Asynchronous requests|Asynchronous requests]]
     - [[Groovy|Groovy]]
     - [[Method Invocation|Method Invocation]]
