@@ -46,7 +46,7 @@ If parameter `javax.ws.rs.Application` is not configured in web.xml then EverRes
 |--------------------|-------------------|-----------------|
 |javax.ws.rs.Application|none|Full qualified name of sub-class of `javax.ws.rs.core.Application` that should deliver classes or instances JAX-RS components|
 |org.everrest.scan.components|false|If `true` then EverRest will look up classes which annotated with `@Path`, `@Provider` and  `@org.everrest.core.Filter` annotations and register it. Note: This parameter will be ignored if `javax.ws.rs.Application` is set up.|
-|org.everrest.scan.skip.packages|org.everrest.core,javax.ws.rs||Packages which should be skipped for scanning. This parameter has sence only if parameter `org.everrest.scan.components` is `true`|
+|org.everrest.scan.skip.packages|org.everrest.core,javax.ws.rs|Packages which should be skipped for scanning. This parameter has sence only if parameter `org.everrest.scan.components` is `true`|
 
 `org.everrest.core.servlet.EverrestInitializedListener` initialize components of EverRest framework.
 
