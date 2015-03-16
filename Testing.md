@@ -2,7 +2,7 @@
 
 # Testing
 
-!EverRest framework provides tools that should help to create test for your services. Here is simple example:
+EverRest framework provides tools that should help to create test for your services. Here is simple example:
 ```java
 import org.everrest.core.RequestHandler;
 import org.everrest.core.tools.ByteArrayContainerResponseWriter;
