@@ -6,5 +6,6 @@
       * [[Resource locators|Resource locators]]
       * [[Request to resource matching|Request Matching]]
     * [[Message Body Providers|Message Body Providers]]
+    * [[Exception handling|Exception handling]]
   * Extensions
   * Integration
