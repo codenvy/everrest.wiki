@@ -5,5 +5,6 @@
       * [[Resource methods|Resource methods]]
       * [[Resource locators|Resource locators]]
       * [[Request to resource matching|Request Matching]]
+    * Message Body Providers
   * Extensions
   * Integration
