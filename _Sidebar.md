@@ -2,8 +2,8 @@
     * [[Overview|Overview]]
     * Resources
       * [[Resources|Resources]]
-      * [[Resource methods|Resource methods]]
-      * [[Resource locators|Resource locators]]
+      * [[Resource Methods|Resource Methods]]
+      * [[Resource Locators|Resource Locators]]
       * [[Request Matching|Request Matching]]
     * [[Message Body Providers|Message Body Providers]]
     * [[Exception handling|Exception handling]]
