@@ -17,4 +17,6 @@
       * [[XHTTP Method Override|XHTTP Method Override]]
       * [[Asynchronous Requests|Asynchronous Requests]]
       * [[Groovy|Groovy]]
+      * [[Method Invocation|Method Invocation]]
+      * [[Request Tracing|Request Tracing]]
   * Integration
