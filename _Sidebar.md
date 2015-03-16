@@ -16,4 +16,5 @@
       * [[ADL|ADL]]
       * [[XHTTP Method Override|XHTTP Method Override]]
       * [[Asynchronous Requests|Asynchronous Requests]]
+      * [[Groovy|Groovy]]
   * Integration
