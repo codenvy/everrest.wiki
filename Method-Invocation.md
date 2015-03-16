@@ -2,10 +2,10 @@
 
 # Method Invocation
 
-Since version 1.0.1 !EverRest make possible to customize process of method invocation.
+Since version 1.0.1 EverRest make possible to customize process of method invocation.
 
 1. Create subclass of `org.everrest.core.impl.method.MethodInvokerDecorator`
-```
+```java
 public class MyMethodInvokerDecorator extends MethodInvokerDecorator
 {
    public MyMethodInvokerDecorator(MethodInvoker invoker)
@@ -25,7 +25,7 @@ public class MyMethodInvokerDecorator extends MethodInvokerDecorator
 ```
 2. Implement `org.everrest.core.impl.method.MethodInvokerDecoratorFactory`.
 
-```
+```java
 public class MyMethodInvokerDecoratorFactory implements MethodInvokerDecoratorFactory
 {
    @Override
@@ -36,7 +36,7 @@ public class MyMethodInvokerDecoratorFactory implements MethodInvokerDecoratorFa
 }
 ```
 3. Create file `META-INF/services/org.everrest.core.impl.method.MethodInvokerDecoratorFactory` with content:
-```
+```java
 org.everrest.test.MyMethodInvokerDecoratorFactory
 ```
 See details about [ServiceLoader](http://docs.oracle.com/javase/6/docs/api/java/util/ServiceLoader.html)
