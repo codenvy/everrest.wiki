@@ -2,8 +2,8 @@
 
 # Exception handling
 
-JAX-RS specification providers interface `ExceptionMapper` to customise exception handing. Implementation of such interface should be able transform exception to specific HTTP response. !ExceptionMappers must be annotated with `@Provider` annotation. !ExceptionMappers are inherited, it minds if mapper for `RuntimeException` registred then it may be used to process all exceptions which extend `RuntimeException` and does not have own mapper. Here is example of implementation of `ExceptionMapper` that you can find in !EverRest samples in subversion repository:
-```
+JAX-RS specification providers interface `ExceptionMapper` to customise exception handing. Implementation of such interface should be able transform exception to specific HTTP response. ExceptionMappers must be annotated with `@Provider` annotation. ExceptionMappers are inherited, it minds if mapper for `RuntimeException` registred then it may be used to process all exceptions which extend `RuntimeException` and does not have own mapper. Here is example of implementation of `ExceptionMapper` that you can find in EverRest samples in subversion repository:
+```java
 package org.everrest.sample.book;
 
 import javax.ws.rs.core.Response;
@@ -20,7 +20,7 @@ public class BookNotFoundExceptionMapper implements ExceptionMapper<BookNotFound
 }
 ```
 It transforms `BookNotFoundException` to response with HTTP status 404. The resource class may be as following:
-```
+```java
 @Path("books")
 public class BookService
 {
@@ -41,8 +41,8 @@ public class BookService
 }
 ```
 
-!EverRest has embedded `ExceptionMapper` that process all exceptions if they have not own mappers:
-```
+EverRest has embedded `ExceptionMapper` that process all exceptions if they have not own mappers:
+```java
 public class DefaultExceptionMapper implements ExceptionMapper<Exception>
 {
    public Response toResponse(Exception exception)
@@ -56,7 +56,7 @@ public class DefaultExceptionMapper implements ExceptionMapper<Exception>
 ```
 
 You are also able to use `javax.ws.rs.WebApplicationException` to deliver correct HTTP response to client. Here is example of usage `WebApplicationException`:
-```
+```java
 @Path("books")
 public class BookService
 {
