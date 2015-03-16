@@ -22,7 +22,7 @@ Content-Type: application/json
 Transfer-Encoding: chunked
 Server: Jetty(6.1.10)
 
-[Massol","title":"JUnit in Action","price":19.37,"pages":386}]({"id":"101","author":"Vincent)
+[{"id":"101","author":"Vincent Massol","title":"JUnit in Action","price":19.37,"pages":386}]
 ```
 
 ### Discard asynchronous request
