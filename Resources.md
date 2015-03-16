@@ -41,7 +41,7 @@ EverrestProcessor processor = new EverrestProcessor(new ResourceBinderImpl(),
 |Annotation type|Description|
 |---------------|-----------|
 |`@javax.ws.rs.Context`|Inject instances of JAX-RS or request components. See details about this annotation bellow.|
-|`@javax.ws.rs.HeaderParam`|Inject the value of header parameter with specified name, e.g. @!HeaderParam("Content-type")|
+|`@javax.ws.rs.HeaderParam`|Inject the value of header parameter with specified name, e.g. @HeaderParam("Content-type")|
 |`@javax.ws.rs.CookieParam`|Inject the value extracted from HTTP cookie.|
 |`@javax.ws.rs.MatrixParam`|Inject the value extracted from URI matrix parameter.|
 |`@javax.ws.rs.QueryParam`|Inject the value extracted from query parameter|
