@@ -24,7 +24,7 @@ public class MyComposer extends EverrestComposer
    }
 }
 ```
-In example above `MyResource` is JAX-RS resource and it will work in per-request lifecycle and `MyProvider` is JAX-RS provider and will work in singleton lifecycle. After that you need set full qualified name of `MyComposer` as `contex-param` with name `webapp-composer-class`. You can find more details about picocontainer web framework here [http://picocontainer.org/web/]. Then you need add following in `web.xml` :
+In example above `MyResource` is JAX-RS resource and it will work in per-request lifecycle and `MyProvider` is JAX-RS provider and will work in singleton lifecycle. After that you need set full qualified name of `MyComposer` as `contex-param` with name `webapp-composer-class`. You can find more details about picocontainer web framework here [[http://picocontainer.org/web/]]. Then you need add following in `web.xml` :
 ```xml
 <context-param>
    <param-name>webapp-composer-class</param-name>
