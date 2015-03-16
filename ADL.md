@@ -3,7 +3,7 @@
 
 The Web Application Description Language (WADL) is an XML-based file format that provides a machine-readable description of RESTful web applications.
 
-!EverRest generates WADL as response for `OPTIONS` request. It does not minds you need create method that annotated as @OPTIONS. If you not create such method in you service !EverRest will create virtual method for you.
+EverRest generates WADL as response for `OPTIONS` request. It does not minds you need create method that annotated as @OPTIONS. If you not create such method in you service EverRest will create virtual method for you.
 
 Lets try to see what will be generated as response for *book service*. You can download project from everrest subversion repository. It is located in `everrest/everrest-samples/book-service`. After download go to sub-project folder and run command: `mvn jetty:run`. When Jetty server starts open other console and run following command:
 ```bash
