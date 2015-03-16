@@ -36,7 +36,7 @@ curl -v -X GET \
 http://localhost:8080/{CONTEXT_NAME}/a
 ```
     You should see something like that as response (As you can see content type is not specified `**/**`):
-```
+```http
 < HTTP/1.1 200 OK
 < Content-Type: **/**
 < Transfer-Encoding: chunked
@@ -59,7 +59,7 @@ public class MyFilter implements ResponseFilter
 }
 ```
     Such filter added content type header to response. Buid you web application and deploy again. The try to access to service via `curl` as you did before. You should see following response (Content-type header present `text/plain`):
-```
+```http
 < HTTP/1.1 200 OK
 < Content-Type: text/plain
 < Transfer-Encoding: chunked
