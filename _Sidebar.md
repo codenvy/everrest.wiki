@@ -22,4 +22,4 @@
   * Integration
       * [[Servlets Integration|Servlets Integration]]
       * [[Exo Container Integration|Exo Container Integration]]
-      * [[Guice|Guice]]
+      * [[Guice Integration|Guice Integration]]
