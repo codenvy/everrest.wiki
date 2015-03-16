@@ -14,4 +14,4 @@ Tracing feature may be enabled by adding query parameter `tracing=true` to the r
   1. Error messages if exceptions occurs when RESTful method invoked.
 
 Here is example of tracing request to one the samples.
-[](https://raw.githubusercontent.com/wiki/codenvy/everrest/images/TracingHeadersEx1.png)
+![](https://raw.githubusercontent.com/wiki/codenvy/everrest/images/TracingHeadersEx1.png)
