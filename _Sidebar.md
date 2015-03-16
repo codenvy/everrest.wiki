@@ -15,5 +15,5 @@
       * [[Filters|Filters]]
       * [[ADL|ADL]]
       * [[XHTTP Method Override|XHTTP Method Override]]
-      * [[Request to resource matching|Request Matching]]
+      * [[Asynchronous Requests|Asynchronous Requests]]
   * Integration
