@@ -2,12 +2,12 @@
     - [[Overview|Overview]]
     - Resources
       - [[Resources|Resources]]
-      - [[Resource Methods|Resource methods]]
-      - [[Resource Locators|Resource locators]]
+      - [[Resource methods|Resource methods]]
+      - [[Resource locators|Resource locators]]
       - [[Request to resource matching|Request Matching]]
-    - [[Message Body Providers|Message body readers and writers]]
+    - [[Message body readers and writers|Message body readers and writers]]
     - [[Exception Handling|Exception Handling]]
-    - [[Dependency Resolving|Dependency resolving]]
+    - [[Dependency resolving|Dependency resolving]]
     - Security
       - [JSR-250](JSR250)
     - [[Testing|Testing]]
