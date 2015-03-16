@@ -2,7 +2,7 @@
 
 # Resource methods
 
-Resource methods are methods of a resource class annotated with request method designation. Method which has such annotations **musr** be public. JAX-RS defines a next set of request methods: `@GET`, `@POST`, `@PUT`, `@DELETE`, `@HEAD`. This set can be extended by writing own annotations and that annotation must be annotated with `@HttpMethod` annotation. Here is example of creation annotation for !WebDav method `PROPFIND`:
+Resource methods are methods of a resource class annotated with request method designation. Method which has such annotations **musr** be public. JAX-RS defines a next set of request methods: `@GET`, `@POST`, `@PUT`, `@DELETE`, `@HEAD`. This set can be extended by writing own annotations and that annotation must be annotated with `@HttpMethod` annotation. Here is example of creation annotation for WebDav method `PROPFIND`:
 ```java
 import java.lang.annotation.ElementType;
 import java.lang.annotation.Retention;
@@ -28,7 +28,7 @@ Parametrs of resources method may containes one of annotation described bellow. 
 | Annotation type | Description | 
 |-----------------|-------------|
 |`@javax.ws.rs.Context`|Inject instances of JAX-RS or request components. See details about this annotation bellow|
-|`@javax.ws.rs.HeaderParam`|Inject the value of header parameter with specified name, e.g. @!HeaderParam("Content-type")|
+|`@javax.ws.rs.HeaderParam`|Inject the value of header parameter with specified name, e.g. @HeaderParam("Content-type")|
 |`@javax.ws.rs.CookieParam`|Inject the value extracted from HTTP cookie|
 |`@javax.ws.rs.MatrixParam`|Inject the value extracted from URI matrix parameter|
 |`@javax.ws.rs.QueryParam`|Inject the value extracted from query parameter|
