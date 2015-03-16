@@ -17,8 +17,8 @@ You can read more about deploing components [[Servlets Integration|here]].
 
 Example:
   1. Create war maven project by using `everrest-project-template-war` as template, see ServletsIntegration
-  1. Add simple *hello world* service:
-```
+  2. Add simple *hello world* service:
+```java
 @Path("a")
 public class MyResource
 {
@@ -29,9 +29,9 @@ public class MyResource
    }
 }
 ```
-  1. Build you project: `mvn package` and deploy it servlet container, e.g. under tomcat.
-  1. Try to access you service by using `curl`:
-```
+  3. Build you project: `mvn package` and deploy it servlet container, e.g. under tomcat.
+  4. Try to access you service by using `curl`:
+```java
 curl -v -X GET \
 http://localhost:8080/{CONTEXT_NAME}/a
 ```
@@ -46,8 +46,8 @@ http://localhost:8080/{CONTEXT_NAME}/a
 ** Closing connection #0
 hello world
 ```
-  1. Add Filter:
-```
+  5. Add Filter:
+```java
 @Filter
 @Path("a")
 public class MyFilter implements ResponseFilter
