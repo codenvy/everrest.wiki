@@ -20,8 +20,8 @@
     - [[Method Invocation|Method Invocation]]
     - [[Request Tracing|Request Tracing]]
   - Integration
-    - [[Servlets|Servlets]]
-    - [[ExoContainer|ExoContainer]]
-    - [[Guice|Guice]]
-    - [[Picocontainer|Picocontainer]]
-    - [[Spring|Spring]]
+    - [[Servlets|Servlets Integration]]
+    - [[ExoContainer|ExoContainer Integration]]
+    - [[Guice|Guice Integration]]
+    - [[Picocontainer|Picocontainer Integration]]
+    - [[Spring|Spring Integration]]
