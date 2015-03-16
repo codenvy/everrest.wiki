@@ -1,7 +1,7 @@
 *Filters*
 # Filters
 
-!EverRest supports request/response/methods filters.
+EverRest supports request/response/methods filters.
   - Request filter able to modify original request (HTTP headers, URLs, HTTP method). To be able add own request filter developer need implement interface `org.everrest.core.RequestFilter`. All implementations of such interface must be annotated with `@org.everrest.core.Filter` annotation.
 
   - Response filter able to change able to modify original response created by RESTful service.  To be able add own response filter developer need implement interface `org.everrest.core.ResponseFilter`. All implementations of such interface must be annotated with `@org.everrest.core.Filter` annotation. It can be usable for adding in response some information which is common for all RESTful services in JAX-RS Application, e. g. Cache-Control header, etc.
