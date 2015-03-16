@@ -14,6 +14,6 @@
   * Extensions
       * [[Filters|Filters]]
       * [[ADL|ADL]]
-      * [[Resource locators|Resource locators]]
+      * [[XHTTP Method Override|XHTTP Method Override]]
       * [[Request to resource matching|Request Matching]]
   * Integration
