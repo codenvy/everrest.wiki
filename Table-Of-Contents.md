@@ -21,7 +21,7 @@
     - [[Request Tracing|Request Tracing]]
   - Integration
     - [[Servlets|Servlets Integration]]
-    - [[ExoContainer|ExoContainer Integration]]
+    - [[ExoContainer|Exo Container Integration]]
     - [[Guice|Guice Integration]]
     - [[Picocontainer|Picocontainer Integration]]
     - [[Spring|Spring Integration]]
