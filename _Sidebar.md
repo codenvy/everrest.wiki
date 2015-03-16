@@ -8,5 +8,7 @@
     * [[Message Body Providers|Message Body Providers]]
     * [[Exception handling|Exception handling]]
     * [[Dependency resolving|Dependency resolving]]
+    * Security
+      * [[JSR250|JSR250]]
   * Extensions
   * Integration
