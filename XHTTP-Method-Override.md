@@ -1,7 +1,7 @@
 *Using of X-HTTP-Method-Override HTTP header*
 # X-HTTP-Method-Override HTTP header
 
-!EverRest has emedded support for `X-HTTP-Method-Override` HTTP headers. This is useful feature in case when client is not able make HTTP request with required HTTP method, e.g. cause firewall restriction.
+EverRest has emedded support for `X-HTTP-Method-Override` HTTP headers. This is useful feature in case when client is not able make HTTP request with required HTTP method, e.g. cause firewall restriction.
 
 For example if client need to make `PUT` request but not able to do that he can make `POST` request instead and add HTTP header `X-HTTP-Method-Override` with 'PUT' value. Server will process such header and do `PUT` request instead of `POST`. This feature is turned on by default to disable it set `org.everrest.http.method.override` context parameter to `false` in `web.xml` file:
 ```xml
