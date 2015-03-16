@@ -4,7 +4,7 @@
       - [[Resources|Resources]]
       - [[Resource Methods|Resource methods]]
       - [[Resource Locators|Resource locators]]
-      - [[Request to resource matching|Request to resource matching]]
+      - [[Request to resource matching|Request Matching]]
     - [[Message Body Providers|Message body readers and writers]]
     - [[Exception Handling|Exception Handling]]
     - [[Dependency Resolving|Dependency resolving]]
