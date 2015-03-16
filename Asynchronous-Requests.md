@@ -2,8 +2,8 @@
 
 # Asynchronous requests
 
-Since version 1.0.1 !EverRest supports asynchronous requests. Request to any resources may be launched in asynchronous mode simple by adding query parameter `async=true` to URL. After such request (if it's success) client get response with status 202 and URL where client may monitor result of request. URL provided in `Location` header and in the entity of response to asynchronous request. Let's try to use asynchronous request with !EverRest samples. Go to the `everrest/everrest-samples/book-service` project and run it by command: `mvn jetty:run`. For next steps we assumes using unix like OS and installed `curl`. If you are under windows check file `running.xml` in folder with `book-service` sample. You can use web browser also. After start server open new console window and type: `curl -X GET -i http://localhost:8080/book-service/books?async=true`. Here is output:
-```
+Since version 1.0.1 EverRest supports asynchronous requests. Request to any resources may be launched in asynchronous mode simple by adding query parameter `async=true` to URL. After such request (if it's success) client get response with status 202 and URL where client may monitor result of request. URL provided in `Location` header and in the entity of response to asynchronous request. Let's try to use asynchronous request with EverRest samples. Go to the `everrest/everrest-samples/book-service` project and run it by command: `mvn jetty:run`. For next steps we assumes using unix like OS and installed `curl`. If you are under windows check file `running.xml` in folder with `book-service` sample. You can use web browser also. After start server open new console window and type: `curl -X GET -i http://localhost:8080/book-service/books?async=true`. Here is output:
+```http
 HTTP/1.1 202 Accepted
 Content-Type: text/plain
 Location: http://localhost:8080/book-service/async/1
@@ -16,7 +16,7 @@ http://localhost:8080/book-service/async/1
 ### Get result of asynchronous request
 
 Once client got such URL it may periodically check URL to get result of asynchronous request. Once request is done client get result of request with corresponded status. If request are still in progress then client get 202 response again. Try to get result of asynchronous request, type next: `curl -X GET http://localhost:8080/book-service/async/1`. Here is output:
-```
+```http
 HTTP/1.1 200 OK
 Content-Type: application/json
 Transfer-Encoding: chunked
@@ -32,7 +32,7 @@ Client may decide to stop asynchronous request. To do that it must make DELETE r
   - Send asynchronous request: `curl -X GET http://localhost:8080/book-service/books?async=true`
   - Discard it: `curl -i -X DELETE http://localhost:8080/book-service/async/2`
   - Check it: `curl -i -X GET http://localhost:8080/book-service/async/2`. As result you will see:
-```
+```http
 HTTP/1.1 404 Not Found
 Content-Type: text/plain
 JAXRS-Body-Provided: Error-Message
