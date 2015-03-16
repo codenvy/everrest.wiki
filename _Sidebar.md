@@ -10,5 +10,6 @@
     * [[Dependency resolving|Dependency resolving]]
     * Security
       * [[JSR250|JSR250]]
+    * [[Testing|Testing]]
   * Extensions
   * Integration
