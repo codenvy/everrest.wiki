@@ -6,7 +6,7 @@ To integrate !EverRest with !ExoContainer you need extend `org.everrest.exoplatf
 ## Configuration
 
 You need to create configuration file that contains description of your JAX-RS components. !ExoContainer is IoC container and it manages all configured components and try resolve their dependencies. **NOTE**: common behavior of !ExoContainer is to have single instance of each component. It minds you not able to inject per-request resources to your JAX-RS services by using annotation on fields or parameters of constructor. If you like to have other behavior you need to use subclass of `javax.ws.rs.core.Application` to deploy you JAX-RS components. In this case you need add FQN your Application instead of add separate components.
-```
+```xml
 <configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.exoplaform.org/xml/ns/kernel_1_0.xsd http://www.exoplaform.org/xml/ns/kernel_1_0.xsd" xmlns="http://www.exoplaform.org/xml/ns/kernel_1_0.xsd">
    <component>
       <type>org.everrest.exoplatform.MyResource</type>
@@ -20,7 +20,7 @@ In example above `MyResource` is JAX-RS resource and it will work in singleton l
 ## Startup `ServletContextListener`
 
 You need to extends `org.everrest.exoplatform.servlet.EverrestExoContextListener` and implement method `getContainer()`. !ExoContainer returned from this method will be scanned for JAX-RS components and all acceptable components will be registered in !EverRest framework. Here simple example how-to get instance of !ExoContainer.
-```
+```java
 public class MyListener extends EverrestExoContextListener
 {
    private StandaloneContainer container;
@@ -50,16 +50,16 @@ public class MyListener extends EverrestExoContextListener
 }
 ```
 All what you need to specify correct URL of your configuration.
-```
+```java
 URL config = servletContext.getResource("/WEB-INF/classes/conf/my-configuration.xml");
 ```
 The use configuration for initialization of !ExoContainer.
-```
+```java
 StandaloneContainer.setConfigurationURL(config.toString());
 container = StandaloneContainer.getInstance();
 ```
 Then you need add your subclass of `EverrestExoContextListener` in web.xml. Result web.xml may be next:
-```
+```xml
 <listener>
    <listener-class>org.everrest.example.MyListener</listener-class>
 </listener>
