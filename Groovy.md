@@ -27,7 +27,7 @@ There is example of `web.xml` file:
    <url-pattern>/*</url-pattern>
 </servlet-mapping>
 ```
-It is close to `web.xml` in ServletsIntegration but contains some specific parameters and web components.
+It is close to `web.xml` in [[Servlets Integration|Servlets Integration]] but contains some specific parameters and web components.
 | **Parameter name** | **Default value** | **Description** |
 |--------------------|-------------------|-----------------|
 |org.everrest.groovy.Application|none|Full qualified name of Groovy or Java class which is subclass of `javax.ws.rs.core.Application`|
