@@ -1,4 +1,4 @@
-*Integration !EverRest with Spring web framework*
+*Integration EverRest with Spring web framework*
 # Spring
 
 First you need configure Spring `DispatcherServlet` in your `web.xml`:
@@ -13,7 +13,7 @@ First you need configure Spring `DispatcherServlet` in your `web.xml`:
       <url-pattern>/*</url-pattern>
 </servlet-mapping>
 ```
-Not need add any others in web.xml since we will use Spring to set up components of !EverRest framework and our JAX-RS components.
+Not need add any others in web.xml since we will use Spring to set up components of EverRest framework and our JAX-RS components.
 
 Since we set `servlet-name` as `everrest` we need create file *everrest-servlet.xml* in the WEB-INF directory of your web application with content as following:
 ```xml
@@ -49,5 +49,5 @@ Note: We set `scope` attribute to `prototype` since we want to have new instance
 
 That is all. We do not need write any additional code to get it work.
 
-Example of !EverRest and Spring integration can be found at subversion repository, see project everrest/everrest-integration/everrest-integration-spring-sample. You can simple run it with command: `mvn jetty:run`.
+Example of EverRest and Spring integration can be found at subversion repository, see project everrest/everrest-integration/everrest-integration-spring-sample. You can simple run it with command: `mvn jetty:run`.
 See details how-to try example in README.html in correspond project.
