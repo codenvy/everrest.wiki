@@ -13,7 +13,7 @@
     * [[Testing|Testing]]
   * Extensions
       * [[Filters|Filters]]
-      * [[Resource methods|Resource methods]]
+      * [[ADL|ADL]]
       * [[Resource locators|Resource locators]]
       * [[Request to resource matching|Request Matching]]
   * Integration
