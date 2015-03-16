@@ -21,4 +21,4 @@
       * [[Request Tracing|Request Tracing]]
   * Integration
       * [[Servlets Integration|Servlets Integration]]
-      * [[Request Tracing|Request Tracing]]
+      * [[Exo Container Integration|Exo Container Integration]]
