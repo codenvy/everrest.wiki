@@ -23,3 +23,5 @@
       * [[Servlets Integration|Servlets Integration]]
       * [[Exo Container Integration|Exo Container Integration]]
       * [[Guice Integration|Guice Integration]]
+      * [[Picocontainer Integration|Picocontainer Integration]]
+      * [[Spring Integration|Spring Integration]]
