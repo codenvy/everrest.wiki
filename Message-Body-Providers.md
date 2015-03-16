@@ -61,7 +61,7 @@ JSON support is embedded in EverRest framework. It supports serialization/deseri
 
 Since version *1.0.2* EverRest supports usage of interfaces of beans as method parameters. Also developer can use arrays, collections and maps of beans. If interface is found as method parameter and method consumes _application/json_ media type then _java.lang.reflect.Proxy_ created and passed in method. This can be very useful feature if GWT framework used for client side. Since version of *2.1.1* GWT supports [http://code.google.com/p/google-web-toolkit/wiki/AutoBean AutoBean](]||) feature. So now developer can use the same interfaces at the server side to restore Java objects from JSON and not need to implement interfaces.
 
-You can see example of using JSON in [[Servlets Integration|Java]] and [[Groovy|Groovy]] based RESTful services .
+You can see example of using JSON in [[Java|Servlets Integration]] and [[Groovy|Groovy]] based RESTful services .
 
 ### Own readers and writers
 
