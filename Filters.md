@@ -13,7 +13,7 @@ Optional all filters can have `@Path` annotation. In this case filter will be ap
 Filters must be packed in .war file with other JAX-RS components. Then there are two ways for deploy filters:
   1. Filters can be deployed via subclass of `javax.ws.rs.core.Application` in the same way as resources and providers.
   1. If  Application subclass is not specified as context-param and scanning of components is turned on they will deployed automatically.
-You can read more about deploing components [[Servlets Integration|here]].
+You can read more about deploing components [[here|Servlets Integration]].
 
 Example:
   1. Create war maven project by using `everrest-project-template-war` as template, see ServletsIntegration
