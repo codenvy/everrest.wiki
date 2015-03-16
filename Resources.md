@@ -13,8 +13,10 @@ Resource is a Java class that uses JAX-RS annotations which describe it as corre
   Note: There is no any requirements about constructors and fields of singleton resources. Developer of resources is responsible about creation instance of resource.
   - *Deploy*
   Root resources may be deployed in EverRest framework in two ways:
-    1. Use `javax.ws.rs.core.Application`. This is abstract class which can deliver instances or classes of resources. Method getClasses() delivers *per-request* resources, method getSingletons() devivers singleton resources.
-```java
+   
+1. Use `javax.ws.rs.core.Application`. This is abstract class which can deliver instances or classes of resources. Method getClasses() delivers *per-request* resources, method getSingletons() devivers singleton resources. 
+ 
+   ```java
 EverrestProcessor processor = new EverrestProcessor(new ResourceBinderImpl(),
    new ApplicationProviderBinder(),
    new DependencySupplierImpl(),
@@ -28,8 +30,9 @@ EverrestProcessor processor = new EverrestProcessor(new ResourceBinderImpl(),
       }
    });
 // processor is ready to process request to your resource(s).
-```
-    1. Under servlet container is possible to scan all classes in you web application to find classes annotated with JAX-RS annotation. See [[Servlets Integration|servlets integration]] for details.
+   ```
+
+2. Under servlet container is possible to scan all classes in you web application to find classes annotated with JAX-RS annotation. See [[Servlets Integration|servlets integration]] for details.
 
 **Constructor parameters and fields**.
 
