@@ -20,3 +20,5 @@
       * [[Method Invocation|Method Invocation]]
       * [[Request Tracing|Request Tracing]]
   * Integration
+      * [[Servlets Integration|Servlets Integration]]
+      * [[Request Tracing|Request Tracing]]
