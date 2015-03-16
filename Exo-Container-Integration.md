@@ -2,7 +2,7 @@ Integration !EverRest framework with !ExoContainer.
 
 # !ExoContainer
 
-To integrate !EverRest with !ExoContainer you need extend `org.everrest.exoplatform.servlet.EverrestExoContextListener` class and create configuration for !ExoContainer. See more details about !ExoContainer [http://platform30.demo.exoplatform.org/docs/refguide/html/part-kernel.html]
+To integrate !EverRest with !ExoContainer you need extend `org.everrest.exoplatform.servlet.EverrestExoContextListener` class and create configuration for !ExoContainer. See more details about ExoContainer [[http://platform30.demo.exoplatform.org/docs/refguide/html/part-kernel.html]]
 ## Configuration
 
 You need to create configuration file that contains description of your JAX-RS components. !ExoContainer is IoC container and it manages all configured components and try resolve their dependencies. **NOTE**: common behavior of !ExoContainer is to have single instance of each component. It minds you not able to inject per-request resources to your JAX-RS services by using annotation on fields or parameters of constructor. If you like to have other behavior you need to use subclass of `javax.ws.rs.core.Application` to deploy you JAX-RS components. In this case you need add FQN your Application instead of add separate components.
