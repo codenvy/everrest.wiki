@@ -13,7 +13,7 @@
     * [[Testing|Testing]]
   * Extensions
     * [[Filters|Filters]]
-    * [[Web Application Description Language (WADL)|ADL]]
+    * [[Web Application Description Language (WADL)|WADL]]
     * [[X-HTTP-Method-Override HTTP header|XHTTP Method Override]]
     * [[Asynchronous requests|Asynchronous requests]]
     * [[Groovy|Groovy]]
