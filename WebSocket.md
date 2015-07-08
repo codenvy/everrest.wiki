@@ -8,5 +8,4 @@ Now, when connection has been succesfully established, it is possible to send an
 
 `{"method":"GET","path":"/books", "uuid":"1"}`
 
-`{"method":"GET","path":"/books","responseCode":202,"uuid":"1"}
-{"headers":[{"name":"Content-Type","value":"application/json"}],"method":"GET","path":"/books","responseCode":200,"uuid":"1","body":"[{\"price\":19.37,\"title\":\"JUnit in Action\",\"pages\":386,\"author\":\"Vincent Massol\",\"id\":\"101\"}]"}`
+As result, you should see two response messages
