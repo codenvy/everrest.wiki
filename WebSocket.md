@@ -10,4 +10,5 @@ Now, when connection has been succesfully established, it is possible to send an
 `{"method":"GET","path":"/books", "uuid":"1"}`
 
 As result, you should see two response messages:
+
 ![](https://raw.githubusercontent.com/wiki/codenvy/everrest/images/WebSocketResponse.png)
