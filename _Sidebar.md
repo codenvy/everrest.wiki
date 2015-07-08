@@ -19,6 +19,7 @@
     * [[Groovy|Groovy]]
     * [[Method Invocation|Method Invocation]]
     * [[Request Tracing|Request Tracing]]
+    * [[Websocket|Websocket]]
   * Integration
     * [[Servlets|Servlets Integration]]
     * [[ExoContainer|Exo Container Integration]]
