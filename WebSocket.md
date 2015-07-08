@@ -18,6 +18,7 @@ How to make REST calls through WebSocket:
 
 `{"method":"GET","path":"/books", "uuid":"1"}`
 
-* As result, you should see two response messages:
+
+As result, you should see two response messages:
 
 ![](https://raw.githubusercontent.com/wiki/codenvy/everrest/images/WebSocketResponse.png)
