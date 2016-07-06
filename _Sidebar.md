@@ -22,7 +22,4 @@
     * [[Websocket|Websocket]]
   * Integration
     * [[Servlets|Servlets Integration]]
-    * [[ExoContainer|Exo Container Integration]]
     * [[Guice|Guice Integration]]
-    * [[Picocontainer|Picocontainer Integration]]
-    * [[Spring|Spring Integration]]
