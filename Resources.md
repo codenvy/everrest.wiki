@@ -16,7 +16,7 @@ Resource is a Java class that uses JAX-RS annotations which describe it as corre
    
 1. Use `javax.ws.rs.core.Application`. This is abstract class which can deliver instances or classes of resources. Method getClasses() delivers *per-request* resources, method getSingletons() devivers singleton resources. 
  
-   ```java
+```java
 EverrestProcessor processor = new EverrestProcessor(new ResourceBinderImpl(),
    new ApplicationProviderBinder(),
    new DependencySupplierImpl(),
